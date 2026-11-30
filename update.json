@@ -1,23 +1,23 @@
 {
-  "versionCode": 54,
-  "versionName": "1.0.51",
+  "versionCode": 55,
+  "versionName": "1.0.52",
   "minVersionCode": 46,
   "url": "https://play.google.com/store/apps/details?id=com.eternalforge.game",
-  "notes": "던전 최강 검 자동출전·통합 2칸 보관함·1배 소탕·보스 대형화",
+  "notes": "무한모드 미하락·랭킹 수정·프리미엄 보상스킵·리뷰 추가",
   "notesI18n": {
-    "ko": "던전 최강 검 자동출전·통합 2칸 보관함·1배 소탕·보스 대형화",
-    "en": "Auto-best dungeon sword, unified 2-slot vault, 1x ticket sweep & giant bosses",
-    "ja": "ダンジョン最強剣自動出陣・2枠統合保管庫・1倍掃討・ボス大型化",
-    "zh-TW": "副本最強武器自動出戰、統一2格保管箱、1倍掃蕩與Boss大幅放大",
-    "zh-CN": "副本最强武器自动出战、统一2格保管箱、1倍扫荡与Boss大幅放大",
-    "th": "ลงดันเจี้ยนด้วยอาวุธแกร่งสุดอัตโนมัติ คลังรวม 2 ช่อง กวาดล้าง 1x และบอสขนาดใหญ่",
-    "vi": "Tự xuất trận vũ khí mạnh nhất, kho chung 2 ô, càn quét 1x & phóng to boss",
-    "id": "Senjata terkuat otomatis di dungeon, brankas 2 slot, sapu 1x & bos raksasa",
-    "es": "Arma más fuerte auto en mazmorra, bóveda 2 ranuras, barrido 1x y jefes gigantes",
-    "pt-BR": "Arma mais forte auto na masmorra, cofre 2 espaços, varredura 1x e chefes gigantes",
-    "de": "Auto-beste Dungeon-Waffe, 2-Slot-Tresor, 1x-Fegen & riesige Bosse",
-    "fr": "Meilleure arme auto en donjon, coffre 2 places, balayage 1x et boss géants"
+    "ko": "무한모드 미하락·랭킹 수정·프리미엄 보상스킵·리뷰 추가",
+    "en": "Endless 100% no-downgrade, +21+ ranking fix, Premium ad-skip & review",
+    "ja": "無限モード下落なし・+21+ランキング修正・プレミアム報酬スキップ・レビュー追加",
+    "zh-TW": "無限模式100%不掉級、+21+排行修正、尊榮免廣告直領與評價入口",
+    "zh-CN": "无限模式100%不掉级、+21+排行修复、尊享免广告直领与评价入口",
+    "th": "โหมดไร้ขีดจำกัดไม่ลดระดับ แก้อันดับ +21+ พรีเมียมรับรางวัลไม่ต้องดูโฆษณา และปุ่มรีวิว",
+    "vi": "Vô tận 100% không tụt cấp, sửa BXH +21+, Premium bỏ qua quảng cáo & đánh giá",
+    "id": "Tanpa Batas anti turun, perbaikan peringkat +21+, Premium lewati iklan & ulasan",
+    "es": "Modo infinito sin descenso, arreglo de ranking +21+, Premium sin anuncios y reseña",
+    "pt-BR": "Modo infinito sem queda, correção ranking +21+, Premium sem anúncios e avaliação",
+    "de": "Endlos ohne Abstieg, +21+ Ranglisten-Fix, Premium ohne Werbung & Bewertung",
+    "fr": "Mode infini sans recul, correctif classement +21+, Premium sans pub et avis"
   },
-  "changedAt": "2026-11-24",
-  "checkedAt": "2026-11-24"
+  "changedAt": "2026-11-30",
+  "checkedAt": "2026-11-30"
 }

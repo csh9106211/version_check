@@ -1,23 +1,23 @@
 {
-  "versionCode": 56,
-  "versionName": "1.0.53",
+  "versionCode": 57,
+  "versionName": "1.0.54",
   "minVersionCode": 46,
   "url": "https://play.google.com/store/apps/details?id=com.eternalforge.game",
-  "notes": "룬 3페이지·10종 룬·점증 비용, 초월 상향·보정, 랭킹 검·유물 수정",
+  "notes": "전 화면 25종 다크 판타지 UI/UX 리마스터·가독성 개선",
   "notesI18n": {
-    "ko": "룬 3페이지·10종 룬·점증 비용, 초월 상향·보정, 랭킹 검·유물 수정",
-    "en": "3 Rune Pages & 10 Runes, Transcendence buff + pity, Ranker weapon & relic fix",
-    "ja": "ルーン3ページ・10種拡張・漸増費用、超越上方修正＆天井補正、ランキング武器・遺物修正",
-    "zh-TW": "符文3頁預設與10種符文、超越大幅上調與失敗保底、排行榜代表武器與遺物修正",
-    "zh-CN": "符文3页预设与10种符文、超越大幅上调与失败保底、排行榜代表武器与遗物修复",
-    "th": "รูน 3 หน้า & 10 ชนิด, บัฟข้ามขีดจำกัด + การันตี, แก้อาวุธและวัตถุโบราณในอันดับ",
-    "vi": "3 Trang Cổ Ngữ & 10 loại, tăng Siêu Việt + bảo hiểm, sửa vũ khí & di vật BXH",
-    "id": "3 Halaman Rune & 10 jenis, buff Transendensi + pity, perbaikan senjata & relik Peringkat",
-    "es": "3 páginas y 10 runas, mejora de Trascendencia + piedad, corrección de arma y reliquias en ranking",
-    "pt-BR": "3 páginas e 10 runas, melhoria de Transcendência + piedade, correção de arma e relíquias no ranking",
-    "de": "3 Runenseiten & 10 Runen, Transzendenz-Buff + Pity, Ranglisten-Waffen- & Relikt-Fix",
-    "fr": "3 pages et 10 runes, buff Transcendance + pitié, correctif arme et reliques du classement"
+    "ko": "전 화면 25종 다크 판타지 UI/UX 리마스터·가독성 개선",
+    "en": "Full 25-screen dark-fantasy UI/UX remaster & readability overhaul",
+    "ja": "全25画面のダークファンタジーUI/UXリマスター＆視認性改善",
+    "zh-TW": "全25個介面暗黑奇幻UI/UX重製與可讀性全面升級",
+    "zh-CN": "全25个界面暗黑奇幻UI/UX重制与可读性全面升级",
+    "th": "รีมาสเตอร์ UI/UX ดาร์กแฟนตาซีครบ 25 หน้าจอและปรับความคมชัด",
+    "vi": "Làm mới giao diện dark-fantasy toàn bộ 25 màn hình & tăng độ nét",
+    "id": "Remaster UI/UX fantasi gelap di 25 layar & peningkatan keterbacaan",
+    "es": "Remasterización UI/UX de 25 pantallas y gran mejora de legibilidad",
+    "pt-BR": "Remasterização UI/UX de 25 telas e grande melhoria na legibilidade",
+    "de": "Dark-Fantasy-UI/UX-Remaster aller 25 Bildschirme & bessere Lesbarkeit",
+    "fr": "Remasterisation UI/UX dark-fantasy des 25 écrans et lisibilité accrue"
   },
-  "changedAt": "2026-11-30",
-  "checkedAt": "2026-11-30"
+  "changedAt": "2026-12-01",
+  "checkedAt": "2026-12-01"
 }

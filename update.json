@@ -1,23 +1,23 @@
 {
-  "versionCode": 58,
-  "versionName": "1.0.55",
+  "versionCode": 59,
+  "versionName": "1.0.56",
   "minVersionCode": 46,
   "url": "https://play.google.com/store/apps/details?id=com.eternalforge.game",
-  "notes": "룬·전당 UI 개편, 딜미터 랭킹 순서 변경, 무한모드 방지 촉매·교환 추가",
+  "notes": "UI 디자인 토큰·명도 대비(WCAG AA)·모달 포커스 및 접근성 개선",
   "notesI18n": {
-    "ko": "룬·전당 UI 개편, 딜미터 랭킹 순서 변경, 무한모드 방지 촉매·교환 추가",
-    "en": "Rune & Hall UI overhaul, Damage Meter ranking order, Endless Guard Catalyst & Alchemy exchange",
-    "ja": "ルーン・殿堂UI刷新、ダメメーター順変更、無限防止触媒＆錬成交換を追加",
-    "zh-TW": "符文與殿堂UI翻新、傷害排行順位調整、新增無盡保護券催化與鍊成兌換",
-    "zh-CN": "符文与殿堂UI翻新、伤害排行顺位调整、新增无尽保护券催化与炼成兑换",
-    "th": "ปรับโฉม UI รูนและหอเกียรติยศ จัดอันดับมิเตอร์ใหม่ เพิ่มตัวเร่งตั๋วป้องกันและสูตรแลกเปลี่ยน",
-    "vi": "Làm mới UI Cổ Ngữ & Điện Vinh Quang, đổi thứ tự bảng xếp hạng, thêm Xúc Tác Vé Bảo Vệ",
-    "id": "Pembaruan UI Rune & Aula, urutan peringkat Damage Meter baru, Katalis & tukar Tiket Pelindung",
-    "es": "Rediseño de Runas y Salón, nuevo orden de clasificación y Catalizador e intercambio de Protección",
-    "pt-BR": "Novo visual de Runas e Salão, ordem do Ranking atualizada e Catalisador/troca de Proteção",
-    "de": "Runen- & Hallen-UI-Upgrade, neue Ranglistenfolge sowie Endlos-Schutzkatalysator & Tausch",
-    "fr": "Refonte UI Runes & Panthéon, nouvel ordre du classement, Catalyseur & échange de Protection"
+    "ko": "UI 디자인 토큰·명도 대비(WCAG AA)·모달 포커스 및 접근성 개선",
+    "en": "Unified UI design tokens, sharper WCAG AA contrast, modal focus & accessibility polish",
+    "ja": "UIデザイントークン整備・コントラスト(WCAG AA)・モーダルフォーカスとアクセシビリティ改善",
+    "zh-TW": "統一UI設計規範、強化WCAG AA文字對比與彈窗焦點無障礙體驗",
+    "zh-CN": "统一UI设计规范、强化WCAG AA文字对比与弹窗焦点无障碍体验",
+    "th": "ปรับระบบดีไซน์โทเคน ความคมชัด WCAG AA โฟกัสหน้าต่าง และการเข้าถึงทั่วแอป",
+    "vi": "Chuẩn hóa thiết kế UI, tăng độ tương phản WCAG AA, cải thiện tiêu điểm hộp thoại & a11y",
+    "id": "Token desain UI terpadu, kontras WCAG AA lebih tajam, fokus modal & peningkatan aksesibilitas",
+    "es": "Tokens de diseño UI unificados, mejor contraste WCAG AA, foco en modales y accesibilidad",
+    "pt-BR": "Tokens de design UI unificados, contraste WCAG AA aprimorado, foco em modais e acessibilidade",
+    "de": "Einheitliche UI-Design-Tokens, besserer WCAG-AA-Kontrast, Modal-Fokus & Barrierefreiheit",
+    "fr": "Jetons UI unifiés, contraste WCAG AA renforcé, focus des modales et accessibilité améliorée"
   },
-  "changedAt": "2026-12-01",
-  "checkedAt": "2026-12-01"
+  "changedAt": "2026-12-02",
+  "checkedAt": "2026-12-02"
 }
